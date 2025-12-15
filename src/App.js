@@ -1,11 +1,9 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+import Body from "./Components/Body";
 const AppLayout=()=>{
     return(
-        <div>
-            <h1>Hello</h1>
-        </div>  
+        <Body />
     )
 }
-const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(<AppLayout />);
+export default AppLayout;
